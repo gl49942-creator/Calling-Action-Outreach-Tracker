@@ -266,7 +266,7 @@ tbody tr.store-row td:first-child { font-weight: 700; color: #1F2D45; }
   <div id="campaign-view">
     <div class="page-header">
       <h1>Dec Calling Action — Outreach Tracker</h1>
-      <p>Tracking period: Dec 1 – Dec 14, 2026</p>
+      <p>Tracking period: Dec 1 – Dec 12, 2026</p>
     </div>
     <div class="card-shell">
       <div class="picker-intro">Select a campaign to view store and CA outreach status</div>
@@ -283,7 +283,7 @@ tbody tr.store-row td:first-child { font-weight: 700; color: #1F2D45; }
   <div id="overview-view" class="hidden">
     <div class="page-header">
       <h1 id="overview-h1"></h1>
-      <p>Tracking period: Dec 1 – Dec 14, 2026</p>
+      <p>Tracking period: Dec 1 – Dec 12, 2026</p>
     </div>
     <div class="card-shell">
       <div class="detail-header">
@@ -1004,7 +1004,7 @@ function _actuallyShowStore(name) {
   const rc = rateColor(s.outreach_rate);
 
   document.getElementById('detail-h1').textContent = label;
-  document.getElementById('detail-sub').textContent = CAMPAIGNS[currentCampaign].name + ' · Dec 1–14 · CA-level breakdown';
+  document.getElementById('detail-sub').textContent = CAMPAIGNS[currentCampaign].name + ' · Dec 1–12 · CA-level breakdown';
   document.getElementById('detail-title-2').textContent = label + ' — Client Advisors';
 
   document.getElementById('store-kpi').innerHTML = `
@@ -1196,7 +1196,7 @@ function exportPDF() {
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(9.5);
     doc.setTextColor(184, 192, 206);
-    doc.text(CAMPAIGNS[currentCampaign].name + ' · Dec 1–14 · CA-level breakdown', 24, 42);
+    doc.text(CAMPAIGNS[currentCampaign].name + ' · Dec 1–12 · CA-level breakdown', 24, 42);
 
     doc.setTextColor(60, 60, 58);
     doc.setFont('helvetica', 'normal');
